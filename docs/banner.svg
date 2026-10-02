@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="CommandPalette: a Cmd-K command palette for SwiftUI on Mac and iPad" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNjhhYWY3YS1mNWY2LTRhYTgtYTU0Ni1iMjE0Y2RiZjViZmIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNpJI265RrkYY+kRmsiqwxYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMjczMjA5Yi1iNTMwLTQwNDgtYmI5ZS05YWU4ZDI3OTJiYzZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoacmgZ2hDvMih/SuVBGR5lgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggiUAeC17UA8yd2U3NAvylByCbGjNCMLXShvSW9uG+Gl6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDGJUpRef/fbVoK4qwFvtnwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCCcln+TYw0pOmW8ZyuW+q0GIae7p9YVE5E3Qpaek4iPbGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBj0Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE2OGFhZjdhLWY1ZjYtNGFhOC1hNTQ2LWIyMTRjZGJmNWJmYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI1YWE2MzM0LWYwYzUtNGRhNS04ODA5LTNmNDFjZWI3MzMyM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCJQB4LXtQDzJ3ZTc0C/KUHIJsaM0IwtdKG9Jb24b4aXqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqSRQZvbQhCct0+pbA9dhK5R1wybHnbV5pU7dhB4p8KyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4PTA/fL1bjOabZV+9iT/CwsVkZpu7kOT+B5DeomaxQx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQA6w4BaZROJEMQTjEe0Doo6gstMRIi/12NGBv46tVJ2iYCrBQr1AFGAMLBSvZf0bqVkfzy7AxZF7uX9iCZOnhK8=</c2pa:manifest></metadata>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#1a1234"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <circle cx="930" cy="280" r="300" fill="url(#glow)" filter="url(#blur)"/>
+
+  <g font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="80" y="235" fill="#ffffff" font-size="58" font-weight="800" letter-spacing="-1.5">CommandPalette</text>
+    <text x="82" y="290" fill="#cbd5e1" font-size="28" font-weight="500">A ⌘K command palette for SwiftUI</text>
+    <g font-size="20" font-weight="600">
+      <rect x="82" y="330" width="124" height="40" rx="20" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+      <text x="144" y="357" fill="#e2e8f0" text-anchor="middle">SwiftUI</text>
+      <rect x="218" y="330" width="148" height="40" rx="20" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+      <text x="292" y="357" fill="#e2e8f0" text-anchor="middle">macOS 14+</text>
+      <rect x="378" y="330" width="152" height="40" rx="20" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+      <text x="454" y="357" fill="#e2e8f0" text-anchor="middle">iPadOS 17+</text>
+      <rect x="542" y="330" width="118" height="40" rx="20" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.25"/>
+      <text x="601" y="357" fill="#e2e8f0" text-anchor="middle">Swift 6</text>
+    </g>
+  </g>
+
+  <!-- Palette -->
+  <g filter="url(#shadow)">
+    <rect x="700" y="70" width="500" height="420" rx="22" fill="#1e2133" stroke="#ffffff" stroke-opacity="0.16"/>
+  </g>
+  <g font-family="-apple-system, 'SF Pro Text', Helvetica, Arial, sans-serif">
+    <!-- Search field -->
+    <circle cx="736" cy="110" r="8" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+    <path d="M742 116 l7 7" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="762" y="118" fill="#f8fafc" font-size="21">new</text>
+    <rect x="802" y="98" width="2" height="25" fill="#a78bfa"/>
+    <rect x="1148" y="99" width="32" height="22" rx="5" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="1164" y="115" fill="#94a3b8" font-size="11" font-weight="600" text-anchor="middle">esc</text>
+    <rect x="700" y="144" width="500" height="1" fill="#ffffff" fill-opacity="0.12"/>
+
+    <!-- Notes -->
+    <text x="724" y="172" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1">NOTES</text>
+    <rect x="718" y="182" width="30" height="30" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+    <path d="M727 203 l2 -6 l9 -9 l4 4 l-9 9 Z" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="760" y="202" font-size="15"><tspan fill="#a78bfa" font-weight="700">New</tspan><tspan fill="#f8fafc"> Note</tspan></text>
+    <g font-size="11" font-weight="600" fill="#94a3b8" text-anchor="middle">
+      <rect x="1134" y="187" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1144" y="201">⌘</text>
+      <rect x="1158" y="187" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1168" y="201">N</text>
+    </g>
+
+    <rect x="718" y="222" width="30" height="30" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+    <path d="M726 231 h4 M733 231 h8 M726 237 h4 M733 237 h8 M726 243 h4 M733 243 h8" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="760" y="242" font-size="15"><tspan fill="#a78bfa" font-weight="700">New</tspan><tspan fill="#f8fafc"> Checklist</tspan></text>
+    <g font-size="11" font-weight="600" fill="#94a3b8" text-anchor="middle">
+      <rect x="1110" y="227" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1120" y="241">⇧</text>
+      <rect x="1134" y="227" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1144" y="241">⌘</text>
+      <rect x="1158" y="227" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1168" y="241">L</text>
+    </g>
+
+    <!-- Folders, selected -->
+    <text x="724" y="282" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1">FOLDERS</text>
+    <rect x="712" y="290" width="476" height="44" rx="10" fill="#8b5cf6" fill-opacity="0.24"/>
+    <rect x="718" y="297" width="30" height="30" rx="8" fill="url(#accent)"/>
+    <path d="M725 305 h6 l2 3 h8 v10 h-16 Z" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="760" y="310" font-size="15"><tspan fill="#c4b5fd" font-weight="700">New</tspan><tspan fill="#ffffff"> Folder</tspan></text>
+    <text x="760" y="326" fill="#a5b4c8" font-size="11">Group notes by project</text>
+    <g font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle">
+      <rect x="1110" y="302" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.12"/><text x="1120" y="316">⇧</text>
+      <rect x="1134" y="302" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.12"/><text x="1144" y="316">⌘</text>
+      <rect x="1158" y="302" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.12"/><text x="1168" y="316">N</text>
+    </g>
+
+    <!-- View -->
+    <text x="724" y="362" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1">VIEW</text>
+    <rect x="718" y="372" width="30" height="30" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="725" y="379" width="16" height="13" rx="2" fill="none" stroke="#cbd5e1" stroke-width="1.8"/>
+    <text x="760" y="392" font-size="15"><tspan fill="#a78bfa" font-weight="700">New</tspan><tspan fill="#f8fafc"> Window</tspan></text>
+    <g font-size="11" font-weight="600" fill="#94a3b8" text-anchor="middle">
+      <rect x="1110" y="377" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1120" y="391">⌥</text>
+      <rect x="1134" y="377" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1144" y="391">⌘</text>
+      <rect x="1158" y="377" width="20" height="20" rx="5" fill="#ffffff" fill-opacity="0.08"/><text x="1168" y="391">N</text>
+    </g>
+    <rect x="718" y="410" width="30" height="30" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+    <path d="M728 418 v14 M724 428 l4 4 l4 -4 M738 432 v-14 M734 422 l4 -4 l4 4" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="760" y="430" font-size="15" fill="#f8fafc">Sort by <tspan fill="#a78bfa" font-weight="700">New</tspan>est First</text>
+
+    <!-- Footer -->
+    <rect x="700" y="452" width="500" height="1" fill="#ffffff" fill-opacity="0.12"/>
+    <g font-size="12" fill="#94a3b8">
+      <rect x="722" y="462" width="18" height="18" rx="4" fill="#ffffff" fill-opacity="0.08"/><text x="731" y="475" text-anchor="middle">↑</text>
+      <rect x="744" y="462" width="18" height="18" rx="4" fill="#ffffff" fill-opacity="0.08"/><text x="753" y="475" text-anchor="middle">↓</text>
+      <text x="770" y="475">Navigate</text>
+      <rect x="840" y="462" width="18" height="18" rx="4" fill="#ffffff" fill-opacity="0.08"/><text x="849" y="475" text-anchor="middle">↩</text>
+      <text x="866" y="475">Run</text>
+      <text x="1178" y="475" text-anchor="end">6 commands</text>
+    </g>
+  </g>
+</svg>
