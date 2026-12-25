@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/CommandPalette/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/CommandPalette/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iPadOS-17%2B%20%C2%B7%20Liquid%20Glass%20on%2026-000000?logo=apple" alt="iPadOS 17+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
 
-**CommandPalette** adds the ⌘K command palette people know from Xcode, Raycast and Linear to your SwiftUI app on the Mac and iPad: **fuzzy search** with highlighted matches, **sections**, **recent commands** at the top, **shortcut hints**, and full **keyboard navigation** (↑ ↓ to move, ↩ to run, ⎋ to close). It floats on Liquid Glass on macOS 26 and iPadOS 26 and on a material before; everything runs on macOS 14 and iOS 17.
+**CommandPalette** adds the ⌘K command palette people know from Xcode, Raycast and Linear to your SwiftUI app on the Mac and iPad: **fuzzy search** with highlighted matches, **sections**, **recent commands** at the top, **shortcut hints**, and full **keyboard navigation** (↑ ↓ to move, ↩ to run, ⎋ to close). It floats on Liquid Glass on macOS 26+ and iPadOS 26+ and on a material before; everything runs on macOS 14 and iOS 17.
 
 ```swift
 NotesView()
@@ -25,7 +25,7 @@ NotesView()
 
 ## Screenshots
 
-Captured from the example app on macOS 26 and an iPad simulator with iPadOS 26 by CI.
+Captured from the example app on macOS 27 and an iPad simulator with iPadOS 27 by CI.
 
 | Mac: recent commands and sections | Mac: searching "new" |
 | :---: | :---: |
@@ -44,7 +44,7 @@ Captured from the example app on macOS 26 and an iPad simulator with iPadOS 26 b
 - **Keyboard navigation** (`CommandPaletteSelection`): ↑ and ↓ skip section headers and wrap around, ↩ runs, ⎋ closes. A click or tap runs a command too.
 - **Shortcut hints** (`CommandShortcut`): `"⇧⌘N"` or `"cmd+shift+n"`, shown as key caps in menu order, convertible to SwiftUI's `KeyboardShortcut`.
 - **⌘K anywhere** (`.commandPaletteShortcut`): the shortcut on its own, for a palette you present yourself. Works on the Mac and on iPad with a hardware keyboard.
-- **Liquid Glass** on macOS 26 and iPadOS 26, a thick material on earlier systems. Every 26 API is behind an availability check.
+- **Liquid Glass** on macOS 26+ and iPadOS 26+, a thick material on earlier systems. Every 26 API is behind an availability check.
 - **Swift 6 strict concurrency**, zero dependencies, the search, ranking, selection and recents logic tested with Swift Testing.
 
 ## Installation
@@ -59,7 +59,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/CommandPalette", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/CommandPalette", from: "1.1.0")
 ]
 ```
 
@@ -199,7 +199,7 @@ Shortcuts in the palette are hints. To make a command's shortcut work while the 
 
 ## How it works
 
-| | macOS 26, iPadOS 26 | macOS 14 and 15, iPadOS 17 and 18 |
+| | macOS 26+, iPadOS 26+ | macOS 14 and 15, iPadOS 17 and 18 |
 | --- | --- | --- |
 | Palette background | `.glassEffect(.regular)` | `.thickMaterial` with a hairline border |
 
@@ -224,7 +224,7 @@ The screenshots come from `scripts/screenshots-mac.sh` and `scripts/screenshots-
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - macOS 14+ or iOS/iPadOS 17+ (Liquid Glass automatically on 26)
 
 ## Contributing
